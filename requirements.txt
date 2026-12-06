@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+numpy
+joblib
+catboost==1.2.8
+scikit-learn
